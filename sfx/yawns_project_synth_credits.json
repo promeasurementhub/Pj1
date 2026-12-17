@@ -1,0 +1,9 @@
+{
+  "ufo_hum": "Original synthetic sound generated in Python with deterministic oscillators and filtered noise for this project.",
+  "ufo_beam": "Original synthetic sound generated in Python with a rising frequency sweep for this project.",
+  "valve_clank": "Original synthetic sound generated in Python from inharmonic resonances and a short noise transient for this project.",
+  "water_rush": "Original synthetic sound generated in Python from band-limited noise and slow amplitude modulation for this project.",
+  "water_burst": "Original synthetic sound generated in Python from filtered noise and short droplet tones for this project.",
+  "school_bell": "Original synthetic bell cue generated in Python for this project.",
+  "warm_sting": "Original synthetic ending chord generated in Python for this project."
+}

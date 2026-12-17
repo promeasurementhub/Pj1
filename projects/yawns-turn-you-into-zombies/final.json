@@ -1,0 +1,3699 @@
+{
+  "shots": {
+    "fps": 30,
+    "width": 720,
+    "height": 960,
+    "shots": [
+      {
+        "id": "shot_01",
+        "set": "waterStreet",
+        "look": "DAY_SUN",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                6,
+                13.4,
+                8.08
+              ],
+              "target": [
+                0,
+                3.5,
+                -30
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                5.28,
+                13,
+                4
+              ],
+              "target": [
+                0,
+                3.5,
+                -30
+              ],
+              "ease": "linear",
+              "f": 149
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7.2,
+                  0.34,
+                  -3
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7.2,
+                  0.68,
+                  -3
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7.2,
+                  0.34,
+                  -21
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7.2,
+                  0.68,
+                  -21
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7.2,
+                  0.34,
+                  -40
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7.2,
+                  0.68,
+                  -40
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "water",
+            "count": 22,
+            "area": [
+              -7,
+              -46,
+              7,
+              -8
+            ],
+            "facing": 0,
+            "mood": "calm",
+            "walk": 0.13,
+            "seed": 11
+          }
+        ],
+        "frames": 150
+      },
+      {
+        "id": "shot_02",
+        "set": "waterStreet",
+        "look": "DAY_SUN",
+        "actors": [
+          {
+            "character": "townsperson",
+            "pos": [
+              -4,
+              -9
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -2,
+                5.8,
+                0.52
+              ],
+              "target": [
+                -4,
+                4.1,
+                -9
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -2.24,
+                5.4,
+                -0.5
+              ],
+              "target": [
+                -4,
+                4.1,
+                -9
+              ],
+              "ease": "linear",
+              "f": 149
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -8
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -8
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 150
+      },
+      {
+        "id": "shot_03",
+        "set": "waterStreet",
+        "look": "DAY_SUN",
+        "actors": [
+          {
+            "character": "townsperson",
+            "pos": [
+              -5,
+              -11
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              },
+              {
+                "v": "bigHappy",
+                "f": 28
+              }
+            ],
+            "clips": [
+              {
+                "clip": "reachForward",
+                "at": 10
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -4,
+                5.8,
+                0.2
+              ],
+              "target": [
+                -5,
+                4,
+                -11
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -4.12,
+                5.4,
+                -1
+              ],
+              "target": [
+                -5,
+                4,
+                -11
+              ],
+              "ease": "linear",
+              "f": 149
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -8
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -8
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          },
+          {
+            "type": "waterBurst",
+            "from": [
+              -6,
+              1.0,
+              -8
+            ],
+            "dir": [
+              0,
+              1,
+              0
+            ],
+            "count": 28,
+            "speed": 0.2,
+            "spread": 0.25,
+            "size": 0.07,
+            "life": 30
+          }
+        ],
+        "frames": 150
+      },
+      {
+        "id": "shot_04",
+        "set": "waterStreet",
+        "look": "DAY_SUN",
+        "actors": [
+          {
+            "character": "townsperson",
+            "pos": [
+              -4,
+              -13
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "disgust",
+                "f": 0
+              },
+              {
+                "v": "bigHappy",
+                "f": 26
+              }
+            ],
+            "clips": [
+              {
+                "clip": "reachForward",
+                "at": 12
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -2,
+                5.9,
+                -2.92
+              ],
+              "target": [
+                -4,
+                4.1,
+                -13
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -2.24,
+                5.5,
+                -4
+              ],
+              "target": [
+                -4,
+                4.1,
+                -13
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -11
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -11
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "id": "shot_05",
+        "set": "waterStreet",
+        "look": "DAY_SUN",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                4,
+                9.4,
+                1.64
+              ],
+              "target": [
+                0,
+                3.5,
+                -23
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                3.52,
+                9,
+                -1
+              ],
+              "target": [
+                0,
+                3.5,
+                -23
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -10
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -10
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -25
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -25
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -39
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -39
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "water",
+            "count": 24,
+            "area": [
+              -7,
+              -44,
+              7,
+              -7
+            ],
+            "mood": "calm",
+            "walk": 0.1,
+            "seed": 14
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "id": "shot_06",
+        "set": "waterStreet",
+        "look": "DAY_SUN",
+        "actors": [
+          {
+            "character": "townsperson",
+            "pos": [
+              -4,
+              -14
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -3,
+                5.8,
+                -5.38
+              ],
+              "target": [
+                -4,
+                4.4,
+                -14
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -3.12,
+                5.4,
+                -6.3
+              ],
+              "target": [
+                -4,
+                4.4,
+                -14
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -12
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -12
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "id": "shot_07",
+        "set": "chakkaratSchool",
+        "look": "DAY_SUN",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                5,
+                18.4,
+                45.76
+              ],
+              "target": [
+                0,
+                6,
+                -8
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                4.4,
+                18,
+                40
+              ],
+              "target": [
+                0,
+                6,
+                -8
+              ],
+              "ease": "linear",
+              "f": 119
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "schoolExterior"
+        },
+        "shadow": {
+          "focus": [
+            0,
+            5,
+            -20
+          ],
+          "extent": 65
+        },
+        "frames": 120
+      },
+      {
+        "id": "shot_08",
+        "set": "chakkaratSchool",
+        "look": "DAY_SUN",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                3,
+                11.4,
+                2.76
+              ],
+              "target": [
+                0,
+                9,
+                -23
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                2.64,
+                11,
+                0
+              ],
+              "target": [
+                0,
+                9,
+                -23
+              ],
+              "ease": "linear",
+              "f": 119
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "schoolExterior"
+        },
+        "frames": 120
+      },
+      {
+        "id": "shot_09",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              0,
+              -8
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "neutralTalk",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -6,
+              -2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "blank",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              1,
+              1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "happyArcs",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "phuphumi",
+            "pos": [
+              7,
+              -2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                2,
+                9.4,
+                17.4
+              ],
+              "target": [
+                0,
+                4,
+                -5
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                1.76,
+                9,
+                15
+              ],
+              "target": [
+                0,
+                4,
+                -5
+              ],
+              "ease": "linear",
+              "f": 119
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "frames": 120
+      },
+      {
+        "id": "shot_10",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              0,
+              -8
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "angryTalk",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "pointUp",
+                "at": 12
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -5,
+              -2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "blank",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              2,
+              -2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "blank",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                6.8,
+                5.44
+              ],
+              "target": [
+                0,
+                4,
+                -8
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                6.4,
+                4
+              ],
+              "target": [
+                0,
+                4,
+                -8
+              ],
+              "ease": "linear",
+              "f": 159
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "frames": 160
+      },
+      {
+        "id": "shot_11",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              0,
+              -8
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "angryTalk",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "handUpQuick",
+                "at": 8
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                6.4,
+                -2.82
+              ],
+              "target": [
+                0,
+                6.7,
+                -12
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                6.0,
+                -3.8
+              ],
+              "target": [
+                0,
+                6.7,
+                -12
+              ],
+              "ease": "linear",
+              "f": 159
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "frames": 160
+      },
+      {
+        "id": "shot_12",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "pan",
+            "pos": [
+              -5,
+              -2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "mouthSmall",
+                "f": 0
+              },
+              {
+                "v": "worried",
+                "f": 35
+              }
+            ]
+          },
+          {
+            "character": "teacher",
+            "pos": [
+              0,
+              -8
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "angryTalk",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "pointUp",
+                "at": 8
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -1,
+                6.2,
+                6.2
+              ],
+              "target": [
+                -3,
+                4.2,
+                -5
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -1.24,
+                5.8,
+                5
+              ],
+              "target": [
+                -3,
+                4.2,
+                -5
+              ],
+              "ease": "linear",
+              "f": 159
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -13,
+                  0.34,
+                  -7
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -13,
+                  0.68,
+                  -7
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 160
+      },
+      {
+        "id": "shot_13",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              0,
+              -8
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "wave",
+                "at": 10
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -5,
+              -1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              0,
+              1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "happyArcs",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "phuphumi",
+            "pos": [
+              5,
+              -1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pim",
+            "pos": [
+              7,
+              4
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                8.4,
+                17.04
+              ],
+              "target": [
+                0,
+                4,
+                -2
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                8,
+                15
+              ],
+              "target": [
+                0,
+                4,
+                -2
+              ],
+              "ease": "linear",
+              "f": 129
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "frames": 130
+      },
+      {
+        "id": "shot_14",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              0,
+              -8
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "shrugOut",
+                "at": 4
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -4,
+              -1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              1,
+              -1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "phuphumi",
+            "pos": [
+              6,
+              -1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                7.2,
+                9.44
+              ],
+              "target": [
+                0,
+                4,
+                -4
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                6.8,
+                8
+              ],
+              "target": [
+                0,
+                4,
+                -4
+              ],
+              "ease": "linear",
+              "f": 129
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "frames": 130
+      },
+      {
+        "id": "shot_15",
+        "set": "chakkaratSchool",
+        "look": "INTERIOR_NEUTRAL",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              0,
+              4
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "deadpan",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -5,
+              2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              -1,
+              3
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "happyArcs",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "phuphumi",
+            "pos": [
+              4,
+              2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pim",
+            "pos": [
+              8,
+              4
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                2,
+                8.2,
+                19.92
+              ],
+              "target": [
+                1,
+                4,
+                2
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                1.88,
+                7.8,
+                18
+              ],
+              "target": [
+                1,
+                4,
+                2
+              ],
+              "ease": "linear",
+              "f": 129
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "classroom"
+        },
+        "frames": 130
+      },
+      {
+        "id": "shot_16",
+        "set": "chakkaratSchool",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              -3.8,
+              -2.5
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "deadpan",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -2.8,
+                7.9,
+                14.3
+              ],
+              "target": [
+                -3.8,
+                4,
+                -2.5
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -2.92,
+                7.5,
+                12.5
+              ],
+              "target": [
+                -3.8,
+                4,
+                -2.5
+              ],
+              "ease": "linear",
+              "f": 169
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "bedroom"
+        },
+        "frames": 170
+      },
+      {
+        "id": "shot_17",
+        "set": "chakkaratSchool",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              -3.8,
+              -2.5
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "deadpan",
+                "f": 0
+              },
+              {
+                "v": "worried",
+                "f": 35
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -3.3,
+                5.5,
+                6.24
+              ],
+              "target": [
+                -3.8,
+                4.7,
+                -2.5
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -3.36,
+                5.1,
+                5.3
+              ],
+              "target": [
+                -3.8,
+                4.7,
+                -2.5
+              ],
+              "ease": "linear",
+              "f": 169
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "bedroom"
+        },
+        "frames": 170
+      },
+      {
+        "id": "shot_18",
+        "set": "chakkaratSchool",
+        "look": "DUSK_MAGENTA",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              -3.8,
+              -2.5
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "blank",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "rest",
+                "at": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -2.8,
+                8.4,
+                9.44
+              ],
+              "target": [
+                -3.8,
+                5,
+                -4.0
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -2.92,
+                8.0,
+                8.0
+              ],
+              "target": [
+                -3.8,
+                5,
+                -4.0
+              ],
+              "ease": "linear",
+              "f": 169
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "bedroom"
+        },
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  8,
+                  7,
+                  -12.2
+                ],
+                "size": [
+                  1.0,
+                  0.08,
+                  1.0
+                ],
+                "color": "#e7e2ff",
+                "glow": 0.8
+              }
+            ]
+          }
+        ],
+        "frames": 170
+      },
+      {
+        "id": "shot_19",
+        "set": "waterStreet",
+        "look": "DUSK_MAGENTA",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                5,
+                23.4,
+                17.52
+              ],
+              "target": [
+                0,
+                10,
+                -34
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                4.4,
+                23,
+                12
+              ],
+              "target": [
+                0,
+                10,
+                -34
+              ],
+              "ease": "linear",
+              "f": 149
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "ufo",
+            "pos": [
+              0,
+              39,
+              -36
+            ],
+            "beam": false
+          }
+        ],
+        "frames": 150
+      },
+      {
+        "id": "shot_20",
+        "set": "waterStreet",
+        "look": "DUSK_MAGENTA",
+        "actors": [
+          {
+            "character": "townsperson",
+            "pos": [
+              -3,
+              -13
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "hollowShock",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                15.4,
+                0.4
+              ],
+              "target": [
+                0,
+                6,
+                -22
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                15,
+                -2
+              ],
+              "target": [
+                0,
+                6,
+                -22
+              ],
+              "ease": "linear",
+              "f": 149
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "ufo",
+            "pos": [
+              0,
+              36,
+              -27
+            ],
+            "beam": true
+          }
+        ],
+        "frames": 150
+      },
+      {
+        "id": "shot_21",
+        "set": "waterStreet",
+        "look": "DUSK_MAGENTA",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                2,
+                12.4,
+                6.24
+              ],
+              "target": [
+                0,
+                4,
+                -24
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                1.76,
+                12,
+                3
+              ],
+              "target": [
+                0,
+                4,
+                -24
+              ],
+              "ease": "linear",
+              "f": 149
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "ufo",
+            "pos": [
+              0,
+              34,
+              -30
+            ],
+            "beam": true
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "water",
+            "count": 30,
+            "area": [
+              -8,
+              -44,
+              8,
+              -8
+            ],
+            "mood": "stunned",
+            "walk": 0.12,
+            "seed": 20
+          }
+        ],
+        "frames": 150
+      },
+      {
+        "id": "shot_22",
+        "set": "waterStreet",
+        "look": "NIGHT_EMBER",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                3,
+                12.4,
+                13.08
+              ],
+              "target": [
+                0,
+                4,
+                -25
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                2.64,
+                12,
+                9
+              ],
+              "target": [
+                0,
+                4,
+                -25
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -11
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -11
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -26
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -26
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -40
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -40
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "zombie",
+            "count": 48,
+            "area": [
+              -8,
+              -54,
+              8,
+              -8
+            ],
+            "mood": "zombie",
+            "walk": 0.24,
+            "run": true,
+            "speed": 0.27,
+            "seed": 81
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "id": "shot_23",
+        "set": "waterStreet",
+        "look": "NIGHT_EMBER",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                7.9,
+                -5.08
+              ],
+              "target": [
+                0,
+                4,
+                -23
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                7.5,
+                -7
+              ],
+              "target": [
+                0,
+                4,
+                -23
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "ufo",
+            "pos": [
+              0,
+              33,
+              -35
+            ],
+            "beam": true
+          },
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -19
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -19
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "zombie",
+            "count": 32,
+            "area": [
+              -7,
+              -38,
+              7,
+              -10
+            ],
+            "mood": "zombie",
+            "walk": 0.35,
+            "run": true,
+            "seed": 82
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "id": "shot_24",
+        "set": "waterStreet",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "townsperson",
+            "pos": [
+              -4,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "hollowShock",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -3,
+                5.9,
+                -2.48
+              ],
+              "target": [
+                -4,
+                4.4,
+                -12
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -3.12,
+                5.5,
+                -3.5
+              ],
+              "target": [
+                -4,
+                4.4,
+                -12
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -10
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -10
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "zombie",
+            "count": 24,
+            "area": [
+              -7,
+              -34,
+              7,
+              -13
+            ],
+            "mood": "zombie",
+            "walk": 0.2,
+            "run": false,
+            "seed": 83
+          }
+        ],
+        "frames": 140
+      },
+      {
+        "id": "shot_25",
+        "set": "waterStreet",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              -3,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "runLeaning",
+                "at": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                -2,
+                6.1,
+                -2.82
+              ],
+              "target": [
+                -3,
+                4.3,
+                -12
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                -2.12,
+                5.7,
+                -3.8
+              ],
+              "target": [
+                -3,
+                4.3,
+                -12
+              ],
+              "ease": "linear",
+              "f": 129
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "frames": 130
+      },
+      {
+        "id": "shot_26",
+        "set": "chakkaratSchool",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              -4,
+              1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "runLeaning",
+                "at": 0
+              }
+            ]
+          },
+          {
+            "character": "teacher",
+            "pos": [
+              -1,
+              -4
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                9.9,
+                18.04
+              ],
+              "target": [
+                -1,
+                5,
+                -1
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.76,
+                9.5,
+                16
+              ],
+              "target": [
+                -1,
+                5,
+                -1
+              ],
+              "ease": "linear",
+              "f": 129
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "waterTower"
+        },
+        "frames": 130
+      },
+      {
+        "id": "shot_27",
+        "set": "chakkaratSchool",
+        "look": "DUSK_MAGENTA",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              -2,
+              -1
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "angryTalk",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "pointUp",
+                "at": 8
+              }
+            ]
+          },
+          {
+            "character": "hero5",
+            "pos": [
+              2,
+              -2
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              },
+              {
+                "v": "bigHappy",
+                "f": 36
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                8.9,
+                12.44
+              ],
+              "target": [
+                0,
+                7,
+                -1
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                8.5,
+                11
+              ],
+              "target": [
+                0,
+                7,
+                -1
+              ],
+              "ease": "linear",
+              "f": 129
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "waterTower"
+        },
+        "frames": 130
+      },
+      {
+        "id": "shot_28",
+        "set": "chakkaratSchool",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              0.2,
+              4.0
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ],
+            "baseY": 0.2,
+            "clips": [
+              {
+                "clip": "reachForward",
+                "at": 14
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                9.4,
+                23.28
+              ],
+              "target": [
+                0,
+                6,
+                2
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                9,
+                21
+              ],
+              "target": [
+                0,
+                6,
+                2
+              ],
+              "ease": "linear",
+              "f": 179
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "waterTower"
+        },
+        "frames": 180
+      },
+      {
+        "id": "shot_29",
+        "set": "chakkaratSchool",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              0.2,
+              4.0
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "worried",
+                "f": 0
+              }
+            ],
+            "baseY": 6.4,
+            "clips": [
+              {
+                "clip": "handUpQuick",
+                "at": 8
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                14.4,
+                17.68
+              ],
+              "target": [
+                0,
+                10,
+                2
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                14,
+                16
+              ],
+              "target": [
+                0,
+                10,
+                2
+              ],
+              "ease": "linear",
+              "f": 179
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "waterTower"
+        },
+        "frames": 180
+      },
+      {
+        "id": "shot_30",
+        "set": "chakkaratSchool",
+        "look": "NIGHT_EMBER",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              3.2,
+              3.1
+            ],
+            "yaw": 180,
+            "faces": [
+              {
+                "v": "nervous",
+                "f": 0
+              },
+              {
+                "v": "bigHappy",
+                "f": 26
+              }
+            ],
+            "baseY": 13.0,
+            "clips": [
+              {
+                "clip": "reachForward",
+                "at": 4
+              },
+              {
+                "clip": "handUpQuick",
+                "at": 23
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                5,
+                18.4,
+                13.84
+              ],
+              "target": [
+                4,
+                16.8,
+                3.2
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                4.88,
+                18.0,
+                12.7
+              ],
+              "target": [
+                4,
+                16.8,
+                3.2
+              ],
+              "ease": "linear",
+              "f": 179
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "setParams": {
+          "mode": "waterTower"
+        },
+        "vfx": [
+          {
+            "type": "waterBurst",
+            "from": [
+              4,
+              13.4,
+              3.1
+            ],
+            "dir": [
+              0.2,
+              0.95,
+              0.05
+            ],
+            "count": 110,
+            "speed": 0.45,
+            "spread": 0.28,
+            "size": 0.09,
+            "life": 46
+          }
+        ],
+        "frames": 180
+      },
+      {
+        "id": "shot_31",
+        "set": "waterStreet",
+        "look": "RAIN_OVERCAST",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                3,
+                14.4,
+                13.08
+              ],
+              "target": [
+                0,
+                5,
+                -25
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                2.64,
+                14,
+                9
+              ],
+              "target": [
+                0,
+                5,
+                -25
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "rain",
+            "count": 1800,
+            "box": [
+              52,
+              28,
+              48
+            ],
+            "centre": [
+              0,
+              14,
+              -20
+            ],
+            "length": 8,
+            "opacity": 0.48
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "zombie",
+            "count": 35,
+            "area": [
+              -8,
+              -50,
+              8,
+              -10
+            ],
+            "mood": "zombie",
+            "walk": 0.22,
+            "seed": 91
+          }
+        ],
+        "frames": 140,
+        "setParams": {
+          "wetness": 0.82
+        }
+      },
+      {
+        "id": "shot_32",
+        "set": "waterStreet",
+        "look": "RAIN_OVERCAST",
+        "actors": [],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                2,
+                10.4,
+                0.64
+              ],
+              "target": [
+                0,
+                4,
+                -24
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                1.76,
+                10,
+                -2
+              ],
+              "target": [
+                0,
+                4,
+                -24
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "rain",
+            "count": 2200,
+            "box": [
+              52,
+              28,
+              48
+            ],
+            "centre": [
+              0,
+              14,
+              -20
+            ],
+            "length": 8,
+            "opacity": 0.55
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "water",
+            "count": 40,
+            "area": [
+              -8,
+              -52,
+              8,
+              -8
+            ],
+            "mood": "cheer",
+            "cheer": 0.3,
+            "walk": 0.12,
+            "seed": 92
+          }
+        ],
+        "frames": 140,
+        "setParams": {
+          "wetness": 0.82
+        }
+      },
+      {
+        "id": "shot_33",
+        "set": "waterStreet",
+        "look": "RAIN_OVERCAST",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              -2,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "teacher",
+            "pos": [
+              2,
+              -13
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                7.8,
+                2.68
+              ],
+              "target": [
+                0,
+                4,
+                -13
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                7.4,
+                1
+              ],
+              "target": [
+                0,
+                4,
+                -13
+              ],
+              "ease": "linear",
+              "f": 139
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "rain",
+            "count": 1300,
+            "box": [
+              45,
+              24,
+              42
+            ],
+            "centre": [
+              0,
+              12,
+              -15
+            ],
+            "length": 7,
+            "opacity": 0.38
+          },
+          {
+            "type": "ufo",
+            "pos": [
+              0,
+              40,
+              -48
+            ],
+            "beam": false,
+            "floatAmp": 1.1
+          }
+        ],
+        "crowds": [
+          {
+            "palette": "water",
+            "count": 26,
+            "area": [
+              -8,
+              -34,
+              8,
+              -9
+            ],
+            "mood": "cheer",
+            "cheer": 0.52,
+            "seed": 93
+          }
+        ],
+        "frames": 140,
+        "setParams": {
+          "wetness": 0.72
+        }
+      },
+      {
+        "id": "shot_34",
+        "set": "waterStreet",
+        "look": "PEACH_HIGHKEY",
+        "actors": [
+          {
+            "character": "teacher",
+            "pos": [
+              -2,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ],
+            "clips": [
+              {
+                "clip": "handUpQuick",
+                "at": 12
+              }
+            ],
+            "talk": [
+              [
+                0,
+                36
+              ]
+            ]
+          },
+          {
+            "character": "hero5",
+            "pos": [
+              2,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "happyArcs",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                6.6,
+                1.44
+              ],
+              "target": [
+                0,
+                4.2,
+                -12
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                6.2,
+                0
+              ],
+              "target": [
+                0,
+                4.2,
+                -12
+              ],
+              "ease": "linear",
+              "f": 112
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -11
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -11
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  6,
+                  0.34,
+                  -11
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  6,
+                  0.68,
+                  -11
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 113
+      },
+      {
+        "id": "shot_35",
+        "set": "waterStreet",
+        "look": "DUSK_MAGENTA",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              0,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "mouthSmall",
+                "f": 0
+              },
+              {
+                "v": "hollowShock",
+                "f": 24
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -4,
+              -11
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              -2,
+              -15
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "happyArcs",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "phuphumi",
+            "pos": [
+              3,
+              -11
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pim",
+            "pos": [
+              5,
+              -15
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                7.1,
+                2.56
+              ],
+              "target": [
+                0,
+                4.1,
+                -12
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                6.7,
+                1
+              ],
+              "target": [
+                0,
+                4.1,
+                -12
+              ],
+              "ease": "linear",
+              "f": 112
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.34,
+                  -10
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -6,
+                  0.68,
+                  -10
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  0,
+                  0.34,
+                  -8
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  0,
+                  0.68,
+                  -8
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  6,
+                  0.34,
+                  -10
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  6,
+                  0.68,
+                  -10
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 113
+      },
+      {
+        "id": "shot_36",
+        "set": "waterStreet",
+        "look": "PEACH_HIGHKEY",
+        "actors": [
+          {
+            "character": "hero5",
+            "pos": [
+              0,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pan",
+            "pos": [
+              -5,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "khamin",
+            "pos": [
+              -2,
+              -16
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "happyArcs",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "phuphumi",
+            "pos": [
+              3,
+              -12
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "bigHappy",
+                "f": 0
+              }
+            ]
+          },
+          {
+            "character": "pim",
+            "pos": [
+              6,
+              -16
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "v": "laugh",
+                "f": 0
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 47,
+          "keys": [
+            {
+              "pos": [
+                1,
+                9.9,
+                8.28
+              ],
+              "target": [
+                0,
+                4,
+                -13
+              ],
+              "f": 0
+            },
+            {
+              "pos": [
+                0.88,
+                9.5,
+                6
+              ],
+              "target": [
+                0,
+                4,
+                -13
+              ],
+              "ease": "linear",
+              "f": 143
+            }
+          ]
+        },
+        "motionBlur": "auto",
+        "vfx": [
+          {
+            "type": "props",
+            "items": [
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.34,
+                  -9
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  -7,
+                  0.68,
+                  -9
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  0,
+                  0.34,
+                  -7
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  0,
+                  0.68,
+                  -7
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  7,
+                  0.34,
+                  -9
+                ],
+                "size": [
+                  0.86,
+                  0.62,
+                  0.86
+                ],
+                "color": "#237b9c"
+              },
+              {
+                "shape": "cyl",
+                "pos": [
+                  7,
+                  0.68,
+                  -9
+                ],
+                "size": [
+                  0.73,
+                  0.045,
+                  0.73
+                ],
+                "color": "#75dce3",
+                "glow": 0.12
+              }
+            ]
+          }
+        ],
+        "frames": 144
+      }
+    ],
+    "cast": {
+      "hero5": {
+        "skin": "#d7a07c",
+        "hair": {
+          "style": "spikyTop",
+          "color": "#17120f"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "varsity",
+            "color": "#f4f1e8",
+            "strip": "#4e8eb1",
+            "trim": "#d5e4e8"
+          },
+          "sleeves": {
+            "color": "#f4f1e8",
+            "cuff": "#4e8eb1"
+          },
+          "legs": {
+            "color": "#24364d",
+            "shoes": "#161b22"
+          }
+        }
+      },
+      "pan": {
+        "skin": "#c98f66",
+        "hair": {
+          "style": "sidePart",
+          "color": "#261b16"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "varsity",
+            "color": "#f6f2e7",
+            "strip": "#c26d3e",
+            "trim": "#efc6a8"
+          },
+          "sleeves": {
+            "color": "#f6f2e7",
+            "cuff": "#c26d3e"
+          },
+          "legs": {
+            "color": "#303944",
+            "shoes": "#17191d"
+          }
+        }
+      },
+      "khamin": {
+        "skin": "#e8c6a2",
+        "hair": {
+          "style": "long",
+          "color": "#181313"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "varsity",
+            "color": "#faf4e7",
+            "strip": "#b85d75",
+            "trim": "#e7b7c5"
+          },
+          "sleeves": {
+            "color": "#faf4e7",
+            "cuff": "#b85d75"
+          },
+          "legs": {
+            "color": "#303944",
+            "shoes": "#252229"
+          }
+        }
+      },
+      "phuphumi": {
+        "skin": "#b98562",
+        "hair": {
+          "style": "tufts",
+          "color": "#3a2418"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "varsity",
+            "color": "#f3f0e6",
+            "strip": "#b18a3a",
+            "trim": "#e8d7a0"
+          },
+          "sleeves": {
+            "color": "#f3f0e6",
+            "cuff": "#b18a3a"
+          },
+          "legs": {
+            "color": "#313743",
+            "shoes": "#18191d"
+          }
+        }
+      },
+      "pim": {
+        "skin": "#f0d2b4",
+        "hair": {
+          "style": "ponytail",
+          "color": "#1b1512"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "varsity",
+            "color": "#f7f1e6",
+            "strip": "#4a9a8c",
+            "trim": "#b7ded3"
+          },
+          "sleeves": {
+            "color": "#f7f1e6",
+            "cuff": "#4a9a8c"
+          },
+          "legs": {
+            "color": "#3c4147",
+            "shoes": "#1b1d20"
+          }
+        }
+      },
+      "teacher": {
+        "skin": "#d7a07c",
+        "hair": {
+          "style": "bun",
+          "color": "#211816"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "coat",
+            "color": "#d8d0bd",
+            "trim": "#7d4e69"
+          },
+          "sleeves": {
+            "color": "#d8d0bd",
+            "cuff": "#7d4e69"
+          },
+          "legs": {
+            "color": "#454050",
+            "shoes": "#211d23"
+          }
+        }
+      },
+      "townsperson": {
+        "skin": "#a97858",
+        "hair": {
+          "style": "curly",
+          "color": "#31231b"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "plain",
+            "color": "#78856a"
+          },
+          "sleeves": {
+            "color": "#78856a"
+          },
+          "legs": {
+            "color": "#3d4140",
+            "shoes": "#191b1b"
+          }
+        }
+      }
+    }
+  },
+  "captions": [],
+  "audio": "audio/yawns_turn_you_into_zombies_mix.wav"
+}
