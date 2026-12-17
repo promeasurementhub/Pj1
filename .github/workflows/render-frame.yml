@@ -1,0 +1,36 @@
+name: Render Yawns Scene Preview
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Render real scene frame
+        run: |
+          npx remotion still src/index.ts Final frame-30.png \
+            --frame=30 \
+            --props="$(cat projects/yawns-turn-you-into-zombies/final.json)" \
+            --log=info
+
+      - name: Upload preview image
+        uses: actions/upload-artifact@v4
+        with:
+          name: yawns-scene-preview
+          path: frame-30.png
+          if-no-files-found: error
